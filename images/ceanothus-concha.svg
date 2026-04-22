@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1dcc0"/>
+      <stop offset="100%" stop-color="#c98a52" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+        <circle cx="400" cy="180" r="80" fill="#7a4a1f"/>
+        <path d="M0 380 Q200 290 400 360 Q600 430 800 320 L800 500 L0 500 Z" fill="#7a4a1f" opacity="0.85"/>
+        <path d="M0 430 Q220 380 400 420 Q580 460 800 400 L800 500 L0 500 Z" fill="#2a1808" opacity="0.4"/>
+        
+  <text x="400" y="525" text-anchor="middle" font-family="Georgia, 'Fraunces', serif" font-size="34" font-weight="600" fill="#2a1808">Ceanothus &#x27;Concha&#x27;</text>
+  <text x="400" y="560" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#2a1808" opacity="0.55">NATIVES</text>
+</svg>

@@ -1,0 +1,764 @@
+{
+  "plants": [
+    {
+      "id": "meyer-lemon",
+      "name": "Improved Meyer Lemon",
+      "botanical": "Citrus × meyeri 'Improved'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/meyer-lemon.jpg",
+      "description": "Thin-skinned, fragrant lemons with a hint of orange sweetness. Nearly everbearing and happy in the ground or a large container."
+    },
+    {
+      "id": "eureka-lemon",
+      "name": "Eureka Lemon",
+      "botanical": "Citrus limon 'Eureka'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/eureka-lemon.jpg",
+      "description": "The grocery-store classic. Tart, juicy, heavy producer nearly year-round on the coast."
+    },
+    {
+      "id": "lisbon-lemon",
+      "name": "Lisbon Lemon",
+      "botanical": "Citrus limon 'Lisbon'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/lisbon-lemon.jpg",
+      "description": "Cold-hardier cousin to Eureka. Vigorous, thorny, and reliable through inland winters."
+    },
+    {
+      "id": "variegated-pink-lemon",
+      "name": "Variegated Pink Lemon",
+      "botanical": "Citrus limon 'Variegated Pink'",
+      "category": "Citrus",
+      "size": "7 gal",
+      "availability": "Limited",
+      "image": "images/variegated-pink-lemon.jpg",
+      "description": "Striped green-and-white foliage, pink-fleshed fruit with clear lemon flavor. Ornamental and edible."
+    },
+    {
+      "id": "washington-navel",
+      "name": "Washington Navel Orange",
+      "botanical": "Citrus sinensis 'Washington'",
+      "category": "Citrus",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/washington-navel.jpg",
+      "description": "The defining California navel. Seedless, easy to peel, and sweet from winter into spring."
+    },
+    {
+      "id": "valencia-orange",
+      "name": "Valencia Orange",
+      "botanical": "Citrus sinensis 'Valencia'",
+      "category": "Citrus",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/valencia-orange.jpg",
+      "description": "The summer-ripening juice orange. Thin-skinned, juicy, and the backbone of fresh-squeezed."
+    },
+    {
+      "id": "moro-blood-orange",
+      "name": "Moro Blood Orange",
+      "botanical": "Citrus sinensis 'Moro'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/moro-blood-orange.jpg",
+      "description": "Garnet-colored flesh with a raspberry-orange flavor. Color deepens with cool nights."
+    },
+    {
+      "id": "cara-cara-orange",
+      "name": "Cara Cara Pink Navel",
+      "botanical": "Citrus sinensis 'Cara Cara'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/cara-cara-orange.jpg",
+      "description": "Low-acid navel with coral-pink flesh and berry-like sweetness. A customer favorite."
+    },
+    {
+      "id": "bearss-lime",
+      "name": "Bearss Seedless Lime",
+      "botanical": "Citrus × latifolia 'Bearss'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/bearss-lime.jpg",
+      "description": "Large, juicy, seedless Persian-type lime. Vigorous grower with few thorns."
+    },
+    {
+      "id": "mexican-lime",
+      "name": "Mexican Key Lime",
+      "botanical": "Citrus × aurantiifolia",
+      "category": "Citrus",
+      "size": "7 gal",
+      "availability": "In Stock",
+      "image": "images/mexican-lime.jpg",
+      "description": "Small, aromatic limes with intense flavor. Heat-loving and productive in frost-free zones."
+    },
+    {
+      "id": "kaffir-lime",
+      "name": "Kaffir Lime",
+      "botanical": "Citrus hystrix",
+      "category": "Citrus",
+      "size": "7 gal",
+      "availability": "In Stock",
+      "image": "images/kaffir-lime.jpg",
+      "description": "Grown for its fragrant double leaves, a staple in Thai cooking. Knobbly fruit, compact habit."
+    },
+    {
+      "id": "owari-satsuma",
+      "name": "Owari Satsuma Mandarin",
+      "botanical": "Citrus unshiu 'Owari'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/owari-satsuma.jpg",
+      "description": "Cold-hardy, nearly seedless mandarin. Loose-skinned, sweet, and early to ripen."
+    },
+    {
+      "id": "gold-nugget-mandarin",
+      "name": "Gold Nugget Mandarin",
+      "botanical": "Citrus reticulata 'Gold Nugget'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "Limited",
+      "image": "images/gold-nugget-mandarin.jpg",
+      "description": "Bumpy-skinned, exceptionally sweet mandarin that hangs well on the tree into summer."
+    },
+    {
+      "id": "pixie-mandarin",
+      "name": "Pixie Mandarin",
+      "botanical": "Citrus reticulata 'Pixie'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/pixie-mandarin.jpg",
+      "description": "Late-season seedless mandarin. Small, sweet, and easy to peel — a kid favorite."
+    },
+    {
+      "id": "rio-red-grapefruit",
+      "name": "Rio Red Grapefruit",
+      "botanical": "Citrus × paradisi 'Rio Red'",
+      "category": "Citrus",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/rio-red-grapefruit.jpg",
+      "description": "Deep red flesh, less of the classic grapefruit bite. Holds color and flavor through spring."
+    },
+    {
+      "id": "oro-blanco-grapefruit",
+      "name": "Oro Blanco Grapefruit",
+      "botanical": "Citrus × 'Oro Blanco'",
+      "category": "Citrus",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/oro-blanco-grapefruit.jpg",
+      "description": "Pomelo-grapefruit cross. Sweet from the start, no bitterness, holds long on the tree."
+    },
+    {
+      "id": "buddhas-hand",
+      "name": "Buddha's Hand Citron",
+      "botanical": "Citrus medica var. sarcodactylis",
+      "category": "Citrus",
+      "size": "7 gal",
+      "availability": "Limited",
+      "image": "images/buddhas-hand.jpg",
+      "description": "Fragrant, finger-shaped fruit with no pulp. Prized for zest, candying, and conversation."
+    },
+    {
+      "id": "nagami-kumquat",
+      "name": "Nagami Kumquat",
+      "botanical": "Citrus japonica 'Nagami'",
+      "category": "Citrus",
+      "size": "7 gal",
+      "availability": "In Stock",
+      "image": "images/nagami-kumquat.jpg",
+      "description": "Oval, tart-sweet fruit eaten skin and all. Compact, cold-tough, and heavily ornamental."
+    },
+    {
+      "id": "calamondin",
+      "name": "Calamondin Sour Orange",
+      "botanical": "× Citrofortunella microcarpa",
+      "category": "Citrus",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/calamondin.jpg",
+      "description": "Nonstop bloom and fruit. Tart little oranges great for marmalade, drinks, and Filipino cooking."
+    },
+    {
+      "id": "hass-avocado",
+      "name": "Hass Avocado",
+      "botanical": "Persea americana 'Hass'",
+      "category": "Fruit Trees",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/hass-avocado.jpg",
+      "description": "The benchmark avocado. Rich, nutty flesh, dark pebbly skin, and a long California harvest window."
+    },
+    {
+      "id": "fuerte-avocado",
+      "name": "Fuerte Avocado",
+      "botanical": "Persea americana 'Fuerte'",
+      "category": "Fruit Trees",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/fuerte-avocado.jpg",
+      "description": "Smooth green skin, creamy flesh, milder than Hass. Winter ripening and cold-tolerant."
+    },
+    {
+      "id": "reed-avocado",
+      "name": "Reed Avocado",
+      "botanical": "Persea americana 'Reed'",
+      "category": "Fruit Trees",
+      "size": "24\" box",
+      "availability": "Limited",
+      "image": "images/reed-avocado.jpg",
+      "description": "Large round summer avocado. Clean buttery flavor, upright growth habit for tight yards."
+    },
+    {
+      "id": "fuyu-persimmon",
+      "name": "Fuyu Persimmon",
+      "botanical": "Diospyros kaki 'Fuyu'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/fuyu-persimmon.jpg",
+      "description": "Non-astringent, crisp-eating persimmon. Fiery fall foliage and ornamental fruit set."
+    },
+    {
+      "id": "hachiya-persimmon",
+      "name": "Hachiya Persimmon",
+      "botanical": "Diospyros kaki 'Hachiya'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/hachiya-persimmon.jpg",
+      "description": "Classic pointed astringent persimmon for baking and drying. Soft-ripe or nothing."
+    },
+    {
+      "id": "fig-black-mission",
+      "name": "Black Mission Fig",
+      "botanical": "Ficus carica 'Mission'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/fig-black-mission.jpg",
+      "description": "Two crops a year of deep purple, jammy figs. California heritage variety, easygoing."
+    },
+    {
+      "id": "fig-brown-turkey",
+      "name": "Brown Turkey Fig",
+      "botanical": "Ficus carica 'Brown Turkey'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/fig-brown-turkey.jpg",
+      "description": "Adaptable fig with rich, mild flavor. Reliable producer in cooler coastal and inland yards."
+    },
+    {
+      "id": "pomegranate-wonderful",
+      "name": "Wonderful Pomegranate",
+      "botanical": "Punica granatum 'Wonderful'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/pomegranate-wonderful.jpg",
+      "description": "Tart-sweet arils on a drought-tough, multi-trunk tree. Orange blooms in spring, jeweled fruit in fall."
+    },
+    {
+      "id": "pomegranate-eversweet",
+      "name": "Eversweet Pomegranate",
+      "botanical": "Punica granatum 'Eversweet'",
+      "category": "Fruit Trees",
+      "size": "7 gal",
+      "availability": "Limited",
+      "image": "images/pomegranate-eversweet.jpg",
+      "description": "Soft-seeded, very sweet pomegranate. Clear juice that doesn't stain like Wonderful."
+    },
+    {
+      "id": "fuji-apple",
+      "name": "Fuji Apple (Semi-Dwarf)",
+      "botanical": "Malus domestica 'Fuji'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/fuji-apple.jpg",
+      "description": "Crisp, extra-sweet apple with excellent storage. Needs a compatible pollinator partner."
+    },
+    {
+      "id": "anna-apple",
+      "name": "Anna Apple (Low-Chill)",
+      "botanical": "Malus domestica 'Anna'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/anna-apple.jpg",
+      "description": "Low-chill apple bred for mild-winter California. Pair with Dorsett Golden for best set."
+    },
+    {
+      "id": "santa-rosa-plum",
+      "name": "Santa Rosa Plum",
+      "botanical": "Prunus salicina 'Santa Rosa'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/santa-rosa-plum.jpg",
+      "description": "Luther Burbank's classic. Deep red skin, amber flesh, tangy-sweet. Self-fertile and heavy-bearing."
+    },
+    {
+      "id": "flavor-king-pluot",
+      "name": "Flavor King Pluot",
+      "botanical": "Prunus × 'Flavor King'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "Limited",
+      "image": "images/flavor-king-pluot.jpg",
+      "description": "Plum-apricot hybrid with deep flavor and dessert-level sweetness. Needs a Santa Rosa or similar pollinator."
+    },
+    {
+      "id": "babcock-peach",
+      "name": "Babcock Peach",
+      "botanical": "Prunus persica 'Babcock'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/babcock-peach.jpg",
+      "description": "Low-chill freestone white peach. Juicy, aromatic, fantastic for Southern California yards."
+    },
+    {
+      "id": "blenheim-apricot",
+      "name": "Blenheim Apricot",
+      "botanical": "Prunus armeniaca 'Blenheim'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/blenheim-apricot.jpg",
+      "description": "The heritage California apricot. Honey-sweet, aromatic, unmatched fresh off the tree."
+    },
+    {
+      "id": "bing-cherry",
+      "name": "Bing Cherry",
+      "botanical": "Prunus avium 'Bing'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "Limited",
+      "image": "images/bing-cherry.jpg",
+      "description": "The iconic dark sweet cherry. Needs a compatible pollinator and a cool-enough winter."
+    },
+    {
+      "id": "hachiya-loquat",
+      "name": "Big Jim Loquat",
+      "botanical": "Eriobotrya japonica 'Big Jim'",
+      "category": "Fruit Trees",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/hachiya-loquat.jpg",
+      "description": "Sweet-tart, apricot-colored fruit and glossy evergreen leaves. Beautiful all year."
+    },
+    {
+      "id": "coast-live-oak",
+      "name": "Coast Live Oak",
+      "botanical": "Quercus agrifolia",
+      "category": "Shade Trees",
+      "size": "36\" box",
+      "availability": "In Stock",
+      "image": "images/coast-live-oak.jpg",
+      "description": "California's defining evergreen oak. Broad canopy, deep roots, heat and drought resilient once established."
+    },
+    {
+      "id": "valley-oak",
+      "name": "Valley Oak",
+      "botanical": "Quercus lobata",
+      "category": "Shade Trees",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/valley-oak.jpg",
+      "description": "Massive deciduous native oak. Long-lived, architectural, the keystone of valley woodlands."
+    },
+    {
+      "id": "western-sycamore",
+      "name": "Western Sycamore",
+      "botanical": "Platanus racemosa",
+      "category": "Shade Trees",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/western-sycamore.jpg",
+      "description": "Fast native with camouflage-peel bark and enormous leaves. Loves a little extra water."
+    },
+    {
+      "id": "chinese-pistache",
+      "name": "Chinese Pistache",
+      "botanical": "Pistacia chinensis",
+      "category": "Shade Trees",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/chinese-pistache.jpg",
+      "description": "Tough, clean street tree with spectacular orange-red fall color. Low water once rooted in."
+    },
+    {
+      "id": "raywood-ash",
+      "name": "Raywood Ash",
+      "botanical": "Fraxinus oxycarpa 'Raywood'",
+      "category": "Shade Trees",
+      "size": "24\" box",
+      "availability": "Limited",
+      "image": "images/raywood-ash.jpg",
+      "description": "Fine-textured canopy with burgundy fall color. Good street or lawn tree at a moderate size."
+    },
+    {
+      "id": "tipu-tree",
+      "name": "Tipu Tree",
+      "botanical": "Tipuana tipu",
+      "category": "Shade Trees",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/tipu-tree.jpg",
+      "description": "Fast-growing, soft-yellow flowers in summer, filtered shade canopy. Tough urban performer."
+    },
+    {
+      "id": "jacaranda",
+      "name": "Jacaranda",
+      "botanical": "Jacaranda mimosifolia",
+      "category": "Shade Trees",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/jacaranda.jpg",
+      "description": "Lavender-blue flower show every late spring. Lacy foliage and a graceful vase shape."
+    },
+    {
+      "id": "crape-myrtle-natchez",
+      "name": "Crape Myrtle 'Natchez'",
+      "botanical": "Lagerstroemia × 'Natchez'",
+      "category": "Ornamentals",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/crape-myrtle-natchez.jpg",
+      "description": "Long-blooming white panicles, cinnamon exfoliating bark, and multi-season interest."
+    },
+    {
+      "id": "crape-myrtle-muskogee",
+      "name": "Crape Myrtle 'Muskogee'",
+      "botanical": "Lagerstroemia × 'Muskogee'",
+      "category": "Ornamentals",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/crape-myrtle-muskogee.jpg",
+      "description": "Soft lavender blooms for over 100 days and clean disease-resistant foliage."
+    },
+    {
+      "id": "japanese-maple-bloodgood",
+      "name": "Japanese Maple 'Bloodgood'",
+      "botanical": "Acer palmatum 'Bloodgood'",
+      "category": "Ornamentals",
+      "size": "15 gal",
+      "availability": "Limited",
+      "image": "images/japanese-maple-bloodgood.jpg",
+      "description": "Deep burgundy leaves hold color through summer. Layered, architectural form."
+    },
+    {
+      "id": "japanese-maple-sangokaku",
+      "name": "Coral Bark Maple 'Sango Kaku'",
+      "botanical": "Acer palmatum 'Sango Kaku'",
+      "category": "Ornamentals",
+      "size": "15 gal",
+      "availability": "Limited",
+      "image": "images/japanese-maple-sangokaku.jpg",
+      "description": "Neon-coral winter bark, butter-yellow fall color, soft green summer foliage. A four-season tree."
+    },
+    {
+      "id": "olive-swan-hill",
+      "name": "Swan Hill Olive (Fruitless)",
+      "botanical": "Olea europaea 'Swan Hill'",
+      "category": "Ornamentals",
+      "size": "36\" box",
+      "availability": "In Stock",
+      "image": "images/olive-swan-hill.jpg",
+      "description": "Silver foliage and sculptural form with none of the fruit mess or pollen allergens."
+    },
+    {
+      "id": "olive-manzanillo",
+      "name": "Manzanillo Olive",
+      "botanical": "Olea europaea 'Manzanillo'",
+      "category": "Ornamentals",
+      "size": "24\" box",
+      "availability": "In Stock",
+      "image": "images/olive-manzanillo.jpg",
+      "description": "Classic California table-olive variety. Rich silver canopy and productive fruit set."
+    },
+    {
+      "id": "ginkgo-autumn-gold",
+      "name": "Autumn Gold Ginkgo",
+      "botanical": "Ginkgo biloba 'Autumn Gold'",
+      "category": "Ornamentals",
+      "size": "24\" box",
+      "availability": "Limited",
+      "image": "images/ginkgo-autumn-gold.jpg",
+      "description": "Male (fruitless) selection. Fan-shaped leaves glow uniform gold each fall."
+    },
+    {
+      "id": "queen-palm",
+      "name": "Queen Palm",
+      "botanical": "Syagrus romanzoffiana",
+      "category": "Palms",
+      "size": "25 gal",
+      "availability": "In Stock",
+      "image": "images/queen-palm.jpg",
+      "description": "Graceful feather fronds on a clean trunk. Fast grower, very California poolside."
+    },
+    {
+      "id": "king-palm",
+      "name": "King Palm",
+      "botanical": "Archontophoenix cunninghamiana",
+      "category": "Palms",
+      "size": "24\" box",
+      "availability": "Limited",
+      "image": "images/king-palm.jpg",
+      "description": "Slim, tall, tropical palm with a clean crownshaft. Best in frost-free, protected sites."
+    },
+    {
+      "id": "mediterranean-fan",
+      "name": "Mediterranean Fan Palm",
+      "botanical": "Chamaerops humilis",
+      "category": "Palms",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/mediterranean-fan.jpg",
+      "description": "Clumping, drought-hardy, cold-tough palm. Tops out small — great for tight spaces."
+    },
+    {
+      "id": "pindo-palm",
+      "name": "Pindo Palm",
+      "botanical": "Butia capitata",
+      "category": "Palms",
+      "size": "25 gal",
+      "availability": "In Stock",
+      "image": "images/pindo-palm.jpg",
+      "description": "Silver-blue arching fronds and edible orange fruit. Exceptionally cold-hardy for a feather palm."
+    },
+    {
+      "id": "sago-palm",
+      "name": "Sago 'Palm'",
+      "botanical": "Cycas revoluta",
+      "category": "Palms",
+      "size": "7 gal",
+      "availability": "In Stock",
+      "image": "images/sago-palm.jpg",
+      "description": "Not a true palm — an ancient cycad with stiff, dark fronds. Sculptural and slow-growing."
+    },
+    {
+      "id": "canary-island-date",
+      "name": "Canary Island Date Palm",
+      "botanical": "Phoenix canariensis",
+      "category": "Palms",
+      "size": "48\" box",
+      "availability": "Limited",
+      "image": "images/canary-island-date.jpg",
+      "description": "Massive pineapple-trunked landmark palm. Specimen scale for estates and boulevards."
+    },
+    {
+      "id": "lavender-provence",
+      "name": "Provence Lavender",
+      "botanical": "Lavandula × intermedia 'Provence'",
+      "category": "Shrubs",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/lavender-provence.jpg",
+      "description": "Tall flower spikes, high oil content, and nonstop bee traffic June through August."
+    },
+    {
+      "id": "lavender-goodwin-creek",
+      "name": "Goodwin Creek Lavender",
+      "botanical": "Lavandula × 'Goodwin Creek Grey'",
+      "category": "Shrubs",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/lavender-goodwin-creek.jpg",
+      "description": "Silver foliage, long bloom window, and tougher than English lavenders in California heat."
+    },
+    {
+      "id": "rosemary-tuscan",
+      "name": "Tuscan Blue Rosemary",
+      "botanical": "Salvia rosmarinus 'Tuscan Blue'",
+      "category": "Shrubs",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/rosemary-tuscan.jpg",
+      "description": "Upright culinary rosemary with deep-blue flowers and thick aromatic needles."
+    },
+    {
+      "id": "boxwood-green-beauty",
+      "name": "Boxwood 'Green Beauty'",
+      "botanical": "Buxus microphylla japonica 'Green Beauty'",
+      "category": "Shrubs",
+      "size": "7 gal",
+      "availability": "In Stock",
+      "image": "images/boxwood-green-beauty.jpg",
+      "description": "Heat-tolerant boxwood that shears cleanly into formal hedges or topiary spheres."
+    },
+    {
+      "id": "hydrangea-endless-summer",
+      "name": "Endless Summer Hydrangea",
+      "botanical": "Hydrangea macrophylla 'Endless Summer'",
+      "category": "Shrubs",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/hydrangea-endless-summer.jpg",
+      "description": "Reblooming mophead in blue, pink, or purple depending on your soil pH."
+    },
+    {
+      "id": "camellia-sasanqua",
+      "name": "Sasanqua Camellia",
+      "botanical": "Camellia sasanqua",
+      "category": "Shrubs",
+      "size": "7 gal",
+      "availability": "In Stock",
+      "image": "images/camellia-sasanqua.jpg",
+      "description": "Fall-blooming evergreen with clean glossy foliage and delicate flowers. Espaliers beautifully."
+    },
+    {
+      "id": "westringia-morning-light",
+      "name": "Morning Light Coast Rosemary",
+      "botanical": "Westringia fruticosa 'Morning Light'",
+      "category": "Shrubs",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/westringia-morning-light.jpg",
+      "description": "Cream-variegated foliage, soft mounding habit. Drought and salt tolerant."
+    },
+    {
+      "id": "agave-blue-glow",
+      "name": "Agave 'Blue Glow'",
+      "botanical": "Agave × 'Blue Glow'",
+      "category": "Succulents",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/agave-blue-glow.jpg",
+      "description": "Perfect rosette with blue leaves edged in red and gold. A focal-point succulent."
+    },
+    {
+      "id": "agave-attenuata",
+      "name": "Foxtail Agave",
+      "botanical": "Agave attenuata",
+      "category": "Succulents",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/agave-attenuata.jpg",
+      "description": "Soft, spineless, pale-green rosette. Graceful arching bloom spike and no dangerous teeth."
+    },
+    {
+      "id": "aloe-hercules",
+      "name": "Aloe 'Hercules'",
+      "botanical": "Aloe × 'Hercules'",
+      "category": "Succulents",
+      "size": "15 gal",
+      "availability": "Limited",
+      "image": "images/aloe-hercules.jpg",
+      "description": "Fast-growing tree aloe hybrid with sculptural trunk and winter flower spires."
+    },
+    {
+      "id": "aloe-vera",
+      "name": "Aloe Vera",
+      "botanical": "Aloe barbadensis",
+      "category": "Succulents",
+      "size": "1 gal",
+      "availability": "In Stock",
+      "image": "images/aloe-vera.jpg",
+      "description": "The kitchen classic. Thick medicinal leaves and yellow spring flowers."
+    },
+    {
+      "id": "echeveria-afterglow",
+      "name": "Echeveria 'Afterglow'",
+      "botanical": "Echeveria × 'Afterglow'",
+      "category": "Succulents",
+      "size": "1 gal",
+      "availability": "In Stock",
+      "image": "images/echeveria-afterglow.jpg",
+      "description": "Dusty lavender-pink rosettes up to 16 inches across. Stunning in mass plantings."
+    },
+    {
+      "id": "senecio-blue-chalk",
+      "name": "Blue Chalk Sticks",
+      "botanical": "Senecio serpens",
+      "category": "Succulents",
+      "size": "1 gal",
+      "availability": "In Stock",
+      "image": "images/senecio-blue-chalk.jpg",
+      "description": "Low-spreading powder-blue groundcover. Great between pavers or as a clean front-of-border."
+    },
+    {
+      "id": "toyon",
+      "name": "Toyon",
+      "botanical": "Heteromeles arbutifolia",
+      "category": "Natives",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/toyon.jpg",
+      "description": "California holly. White summer flowers, flame-red winter berries, evergreen year-round."
+    },
+    {
+      "id": "manzanita-dr-hurd",
+      "name": "Manzanita 'Dr. Hurd'",
+      "botanical": "Arctostaphylos × 'Dr. Hurd'",
+      "category": "Natives",
+      "size": "15 gal",
+      "availability": "In Stock",
+      "image": "images/manzanita-dr-hurd.jpg",
+      "description": "Mahogany bark, small evergreen tree form, early urn-shaped blooms feed winter pollinators."
+    },
+    {
+      "id": "ceanothus-concha",
+      "name": "Ceanothus 'Concha'",
+      "botanical": "Ceanothus × 'Concha'",
+      "category": "Natives",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/ceanothus-concha.jpg",
+      "description": "Cobalt-blue spring clouds on dense glossy foliage. A pollinator magnet."
+    },
+    {
+      "id": "white-sage",
+      "name": "White Sage",
+      "botanical": "Salvia apiana",
+      "category": "Natives",
+      "size": "1 gal",
+      "availability": "In Stock",
+      "image": "images/white-sage.jpg",
+      "description": "Silvery, aromatic California native. Ceremonial, sculptural, and deeply water-wise."
+    },
+    {
+      "id": "cleveland-sage",
+      "name": "Cleveland Sage",
+      "botanical": "Salvia clevelandii",
+      "category": "Natives",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/cleveland-sage.jpg",
+      "description": "Fragrant foliage and whorled violet-blue flowers. Drought-tough and bee-beloved."
+    },
+    {
+      "id": "california-poppy",
+      "name": "California Poppy (Pot-Grown)",
+      "botanical": "Eschscholzia californica",
+      "category": "Natives",
+      "size": "1 gal",
+      "availability": "Limited",
+      "image": "images/california-poppy.jpg",
+      "description": "The state flower. Established one-gallon plants for instant meadow color."
+    },
+    {
+      "id": "coffeeberry-eve-case",
+      "name": "Coffeeberry 'Eve Case'",
+      "botanical": "Frangula californica 'Eve Case'",
+      "category": "Natives",
+      "size": "5 gal",
+      "availability": "In Stock",
+      "image": "images/coffeeberry-eve-case.jpg",
+      "description": "Compact evergreen native shrub. Red-to-black berries feed birds, glossy foliage stays tidy."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6efd9"/>
+      <stop offset="100%" stop-color="#7c9966" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+        <ellipse cx="400" cy="320" rx="180" ry="120" fill="#3f5a2b"/>
+        <ellipse cx="320" cy="280" rx="90" ry="70" fill="#3f5a2b" opacity="0.85"/>
+        <ellipse cx="480" cy="280" rx="90" ry="70" fill="#3f5a2b" opacity="0.85"/>
+        
+  <text x="400" y="525" text-anchor="middle" font-family="Georgia, 'Fraunces', serif" font-size="34" font-weight="600" fill="#172312">Sasanqua Camellia</text>
+  <text x="400" y="560" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#172312" opacity="0.55">SHRUBS</text>
+</svg>

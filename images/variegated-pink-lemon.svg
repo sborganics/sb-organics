@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#f4b942" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+        <ellipse cx="400" cy="270" rx="155" ry="155" fill="#e07a00" />
+        <path d="M400 115 Q420 80 470 95 Q455 145 400 130 Z" fill="#3a2a00" opacity="0.55"/>
+        <path d="M270 270 Q400 220 530 270" stroke="white" stroke-width="3" fill="none" opacity="0.45"/>
+        
+  <text x="400" y="525" text-anchor="middle" font-family="Georgia, 'Fraunces', serif" font-size="34" font-weight="600" fill="#3a2a00">Variegated Pink Lemon</text>
+  <text x="400" y="560" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#3a2a00" opacity="0.55">CITRUS</text>
+</svg>

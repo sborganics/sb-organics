@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde2e2"/>
+      <stop offset="100%" stop-color="#c1432a" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+        <circle cx="400" cy="240" r="135" fill="#7a1f0f"/>
+        <circle cx="332" cy="290" r="80" fill="#7a1f0f" opacity="0.85"/>
+        <circle cx="468" cy="290" r="80" fill="#7a1f0f" opacity="0.85"/>
+        <rect x="385" y="345" width="30" height="100" fill="#2a0a04" opacity="0.55"/>
+        
+  <text x="400" y="525" text-anchor="middle" font-family="Georgia, 'Fraunces', serif" font-size="34" font-weight="600" fill="#2a0a04">Fuerte Avocado</text>
+  <text x="400" y="560" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#2a0a04" opacity="0.55">FRUIT TREES</text>
+</svg>

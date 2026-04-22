@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfeadd"/>
+      <stop offset="100%" stop-color="#2f8557" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M400 280 Q231.0 80 140 20" stroke="#0e4a30" stroke-width="38" stroke-linecap="round" fill="none" opacity="0.9"/><path d="M400 280 Q309.0 80 260 20" stroke="#0e4a30" stroke-width="38" stroke-linecap="round" fill="none" opacity="0.9"/><path d="M400 280 Q400.0 80 400 20" stroke="#0e4a30" stroke-width="38" stroke-linecap="round" fill="none" opacity="0.9"/><path d="M400 280 Q491.0 80 540 20" stroke="#0e4a30" stroke-width="38" stroke-linecap="round" fill="none" opacity="0.9"/><path d="M400 280 Q569.0 80 660 20" stroke="#0e4a30" stroke-width="38" stroke-linecap="round" fill="none" opacity="0.9"/><rect x="390" y="280" width="20" height="170" fill="#04190f" opacity="0.6"/>
+  <text x="400" y="525" text-anchor="middle" font-family="Georgia, 'Fraunces', serif" font-size="34" font-weight="600" fill="#04190f">Mediterranean Fan Palm</text>
+  <text x="400" y="560" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#04190f" opacity="0.55">PALMS</text>
+</svg>
