@@ -8,43 +8,46 @@ public_folder: "images"
 collections:
   - name: "catalog"
     label: "Plant Catalog"
-    file: "products.json"
-    format: "json"
     description: "Add, edit, or remove plants from the SB Organics catalog."
     editor:
       preview: false
-    fields:
-      - label: "Plants"
-        name: "plants"
-        widget: "list"
-        label_singular: "Plant"
-        summary: "{{fields.name}} — {{fields.category}} — {{fields.size}}"
-        collapsed: true
+    files:
+      - name: "plants"
+        label: "All Plants"
+        file: "products.json"
+        format: "json"
         fields:
-          - { label: "ID (lowercase, dashes, no spaces)", name: "id", widget: "string", hint: "e.g. meyer-lemon. Used as the filename and URL slug." }
-          - { label: "Plant Name", name: "name", widget: "string" }
-          - { label: "Botanical Name", name: "botanical", widget: "string" }
-          - label: "Category"
-            name: "category"
-            widget: "select"
-            options:
-              - "Citrus"
-              - "Fruit Trees"
-              - "Shade Trees"
-              - "Ornamentals"
-              - "Palms"
-              - "Shrubs"
-              - "Succulents"
-              - "Natives"
-          - { label: "Container Size", name: "size", widget: "string", hint: "e.g. 5 gal, 15 gal, 24\" box" }
-          - label: "Availability"
-            name: "availability"
-            widget: "select"
-            options:
-              - "In Stock"
-              - "Limited"
-              - "Coming Soon"
-              - "Sold Out"
-            default: "In Stock"
-          - { label: "Description", name: "description", widget: "text", hint: "1-2 sentences about this plant. Your own words are best." }
-          - { label: "Photo", name: "image", widget: "image", required: false, hint: "Upload a JPG or PNG. Landscape orientation works best." }
+          - label: "Plants"
+            name: "plants"
+            widget: "list"
+            label_singular: "Plant"
+            summary: "{{fields.name}} — {{fields.category}} — {{fields.size}}"
+            collapsed: true
+            fields:
+              - { label: "ID (lowercase, dashes, no spaces)", name: "id", widget: "string", hint: "e.g. meyer-lemon. Used as the filename and URL slug." }
+              - { label: "Plant Name", name: "name", widget: "string" }
+              - { label: "Botanical Name", name: "botanical", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options:
+                  - "Citrus"
+                  - "Fruit Trees"
+                  - "Shade Trees"
+                  - "Ornamentals"
+                  - "Palms"
+                  - "Shrubs"
+                  - "Succulents"
+                  - "Natives"
+              - { label: "Container Size", name: "size", widget: "string", hint: "e.g. 5 gal, 15 gal, 24\" box" }
+              - label: "Availability"
+                name: "availability"
+                widget: "select"
+                options:
+                  - "In Stock"
+                  - "Limited"
+                  - "Coming Soon"
+                  - "Sold Out"
+                default: "In Stock"
+              - { label: "Description", name: "description", widget: "text", hint: "1-2 sentences about this plant. Your own words are best." }
+              - { label: "Photo", name: "image", widget: "image", required: false, hint: "Upload a JPG or PNG. Landscape orientation works best." }
